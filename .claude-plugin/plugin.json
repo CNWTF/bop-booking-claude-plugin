@@ -1,0 +1,23 @@
+{
+  "name": "bop-booking",
+  "version": "1.0.0",
+  "description": "Find local service businesses in Taiwan, check open time slots, and request, complete, modify, check, or cancel bookings from Claude. No sign-in required.",
+  "author": {
+    "name": "Seller Tech U.S.A. LLC",
+    "email": "tc@srct.tw",
+    "url": "https://mcp.srct.tw/"
+  },
+  "homepage": "https://mcp.srct.tw/",
+  "license": "LicenseRef-Proprietary",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mcp.srct.tw/privacy",
+  "keywords": [
+    "booking",
+    "appointments",
+    "scheduling",
+    "local-services",
+    "taiwan",
+    "fitness",
+    "classes"
+  ]
+}

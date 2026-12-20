@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bop": {
+      "type": "http",
+      "url": "https://mcp.srct.tw/mcp"
+    }
+  }
+}
