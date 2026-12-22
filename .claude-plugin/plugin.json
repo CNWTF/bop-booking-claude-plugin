@@ -1,6 +1,6 @@
 {
   "name": "bop-booking",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find local service businesses in Taiwan, check open time slots, and request, complete, modify, check, or cancel bookings from Claude. No sign-in required.",
   "author": {
     "name": "Seller Tech U.S.A. LLC",

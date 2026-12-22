@@ -4,7 +4,7 @@ Connect Claude to **BOP** to discover local service businesses in Taiwan, inspec
 
 ## What It Does
 
-This plugin connects to the remote BOP MCP server (`https://mcp.srct.tw/mcp`) over Streamable HTTP. No local code, `npx`, or `uvx` process runs on your machine.
+This plugin connects to the remote BOP MCP server (`https://mcp.srct.tw/mcp`) over Streamable HTTP. No local code or background process runs on your machine.
 
 Available tools (9):
 
