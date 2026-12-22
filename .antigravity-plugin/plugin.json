@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "bop-booking",
+  "displayName": "BOP",
+  "version": "1.0.0",
+  "description": "Find local service businesses in Taiwan, check open time slots, and request, complete, modify, check, or cancel bookings. No sign-in required.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Find personal trainers or gyms in Taipei with open slots this week",
+    "Check the services, prices, and cancellation policy for a business on BOP",
+    "Check or reschedule my existing BOP booking using my booking ID and token"
+  ],
+  "author": {
+    "name": "Seller Tech U.S.A. LLC",
+    "email": "tc@srct.tw",
+    "url": "https://mcp.srct.tw/"
+  },
+  "homepage": "https://mcp.srct.tw/",
+  "repository": "https://github.com/CNWTF/bop-booking-claude-plugin",
+  "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "booking",
+    "appointments",
+    "scheduling",
+    "local-services",
+    "taiwan",
+    "fitness",
+    "classes"
+  ]
+}
